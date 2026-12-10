@@ -4,7 +4,7 @@
 
 2025.12~2026.2 [MoonBit](https://moonbitlang.com) AI Intern
 
-2025.1~2025.3 [MoonBit](https://moonbitlang.com) Programming Language Tool Development Intern
+2025.12~2025.3 [MoonBit](https://moonbitlang.com) Programming Language Tool Development Intern
 
 2024.12~2026.1 [ISCAS PLCT Lab](https://github.com/plctlab) Internship Student Mentor
 
